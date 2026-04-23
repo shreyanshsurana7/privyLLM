@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+redis
+presidio-analyzer
+presidio-anonymizer
+spacy
+httpx
+python-dotenv
